@@ -1,5 +1,10 @@
-# Quick installation notes
-These are some commands I've ran while preparing the rPi Zero, I will eventually write up a formal guide if somebody else has not already (you can copy & paste these into a shell script).
+# Hardware Used
+* Raspberry Pi Zero
+* Battery Pack
+* USB-OTG cable, allowing power (Or USB hub)
+
+# Quick raspbian notes
+These are some commands I've ran while preparing raspbian. I will eventually write up a formal guide if somebody else has not already (copy & paste these into a shell script for easy prep).
 
 ```
 make INTERMEZZO=/usr/share/fusee-nano/intermezzo.bin
