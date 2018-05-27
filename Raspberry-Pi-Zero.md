@@ -2,7 +2,7 @@
 These are some notes I've taken while preparing the rPi Zero, I will eventually write up a formal guide if somebody else has not already.
 
 ```
-make INTERMEZZO=/usr/share/fusee-nano/intermezzo.bin` 
+make INTERMEZZO=/usr/share/fusee-nano/intermezzo.bin
 sudo cp fusee-nano /usr/bin
 sudo mkdir /usr/share/fusee-nano
 sudo cp files/intermezzo.bin /usr/share/fusee-nano/
